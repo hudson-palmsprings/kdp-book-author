@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "kdp-web-tools": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/kdp_agent/.venv/Scripts/python.exe",
+      "args": ["${workspaceFolder}/kdp_agent/mcp_server.py"],
+      "cwd": "${workspaceFolder}/kdp_agent"
+    }
+  }
+}
