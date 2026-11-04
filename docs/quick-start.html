@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KDP Expert Agent — Quick Start</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+      background: #0f0f1a;
+      color: #e0e0f0;
+      padding: 40px 20px;
+      line-height: 1.7;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 {
+      color: #a78bfa;
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #888;
+      font-size: 0.95rem;
+      margin-bottom: 36px;
+      border-bottom: 1px solid #2a2a3e;
+      padding-bottom: 20px;
+    }
+    .step {
+      background: #16213e;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      border-left: 4px solid #7c3aed;
+      position: relative;
+    }
+    .step-number {
+      display: inline-block;
+      background: #7c3aed;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.8rem;
+      border-radius: 20px;
+      padding: 2px 12px;
+      margin-bottom: 10px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .step h2 {
+      color: #c4b5fd;
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+    .step p { color: #cbd5e1; margin-bottom: 10px; }
+    .step p:last-child { margin-bottom: 0; }
+    a { color: #818cf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    pre {
+      background: #0d1117;
+      border: 1px solid #2a2a3e;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 12px;
+      overflow-x: auto;
+    }
+    code {
+      font-family: 'Cascadia Code', 'Consolas', monospace;
+      font-size: 0.9rem;
+      color: #7dd3fc;
+    }
+    pre code { color: #a5f3fc; }
+    .note {
+      background: #1e2d1e;
+      border-left: 3px solid #4ade80;
+      border-radius: 0 8px 8px 0;
+      padding: 12px 16px;
+      margin-top: 12px;
+      color: #86efac;
+      font-size: 0.88rem;
+    }
+    .tip {
+      background: #1e2535;
+      border-left: 3px solid #60a5fa;
+      border-radius: 0 8px 8px 0;
+      padding: 12px 16px;
+      margin-top: 12px;
+      color: #93c5fd;
+      font-size: 0.88rem;
+    }
+    .footer {
+      margin-top: 40px;
+      color: #555;
+      font-size: 0.82rem;
+      border-top: 1px solid #2a2a3e;
+      padding-top: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <h1>KDP Expert AI Agent</h1>
+  <p class="subtitle">Quick Start Guide — get the CLI agent running in 3 steps</p>
+
+  <!-- Step 1 -->
+  <div class="step">
+    <span class="step-number">Step 1</span>
+    <h2>Add Your Groq API Key</h2>
+    <p>
+      Get a free API key at
+      <a href="https://console.groq.com" target="_blank">console.groq.com</a>
+      (sign up takes about 30 seconds — no credit card required).
+    </p>
+    <p>
+      Then open <code>kdp_agent/.env</code> and replace the placeholder with your key:
+    </p>
+    <pre><code>GROQ_API_KEY=your_actual_key_here</code></pre>
+    <div class="note">
+      <strong>No key?</strong> The agent will automatically fall back to <strong>Ollama</strong>
+      (local model) if it's running on your machine. Install from
+      <a href="https://ollama.ai" target="_blank">ollama.ai</a>, then run
+      <code>ollama pull llama3.2:3b</code>.
+    </div>
+  </div>
+
+  <!-- Step 2 -->
+  <div class="step">
+    <span class="step-number">Step 2</span>
+    <h2>Activate the Virtual Environment &amp; Run</h2>
+    <p>Open a terminal, navigate to the <code>kdp_agent</code> folder, activate the venv, and start the agent:</p>
+    <pre><code>cd "c:\Users\mitrari\Downloads\Finance\New folder\KDP\kdp_agent"
+.venv\Scripts\activate
+python main.py</code></pre>
+    <div class="tip">
+      On first launch the agent will display a welcome banner and tell you which backend
+      (Groq or Ollama) is active. Type <code>/help</code> to see all commands.
+    </div>
+  </div>
+
+  <!-- Step 3 -->
+  <div class="step">
+    <span class="step-number">Step 3</span>
+    <h2>Use the VS Code Copilot Agent</h2>
+    <p>
+      Inside VS Code, open Copilot Chat and type <code>@KDP Expert</code> followed by your
+      question. The agent has access to live web search and scraping tools via the MCP server.
+    </p>
+    <p>Examples:</p>
+    <pre><code>@KDP Expert write a back-cover blurb for my wombat mastermind journal
+@KDP Expert what are the best BookTok hashtags for journals right now?
+@KDP Expert /search amazon kdp royalty rates 2026</code></pre>
+    <div class="note">
+      The MCP server starts automatically when VS Code loads the workspace.
+      If tools don't appear, reload the window: <code>Ctrl+Shift+P</code> → <em>Reload Window</em>.
+    </div>
+  </div>
+
+  <!-- How to Invoke the Tool -->
+  <div class="step" style="border-left-color: #f59e0b;">
+    <span class="step-number" style="background:#b45309;">How to Invoke the Tool</span>
+    <h2>Two Entry Points — Two Separate Systems</h2>
+    <p>There are two independent ways to use the KDP Expert. They do <strong>not</strong> share sessions or communicate with each other.</p>
+
+    <p><strong>1 — CLI Agent (terminal)</strong></p>
+    <p>Run <code>python main.py</code> and type after the <code>you:</code> prompt. Uses your Groq API key, ChromaDB RAG memory, and the tools in <code>kdp_agent/</code>. Fully self-contained.</p>
+
+    <p style="margin-top:14px;"><strong>2 — @KDP Expert in GitHub Copilot Chat (VS Code)</strong></p>
+    <p>A custom Copilot agent defined by <code>.github/copilot-instructions.md</code>. Runs inside the VS Code Copilot Chat panel using Copilot's models and MCP tools.</p>
+
+    <div class="tip">
+      <strong>Do I need to type <code>@KDP Expert</code> every message?</strong><br>
+      No. Once the agent is selected for a session — either by typing <code>@KDP Expert</code> in your first message or by choosing it from the agent picker — it stays active for the <em>entire conversation</em>.<br><br>
+      However, each <strong>new chat session</strong> (new tab or <code>+</code> button) requires you to invoke it again: type <code>@KDP Expert</code> or select it from the agent dropdown at the bottom of the chat input box. The selection does not persist across new sessions.
+    </div>
+  </div>
+
+  <!-- CLI Commands Reference -->
+  <div class="step" style="border-left-color: #0ea5e9;">
+    <span class="step-number" style="background:#0369a1;">CLI Commands Reference</span>
+    <h2>Available Commands in the CLI</h2>
+    <pre><code>/search &lt;query&gt;           Force a live web search
+/scrape &lt;url&gt;             Fetch and analyse any webpage
+/sources                  List your trusted research sources
+/add-source &lt;url&gt; [name]  Add a URL to trusted sources
+/history                  List all saved chat sessions
+/load &lt;# or filename&gt;    Load a past session into context
+/clear                    Clear current conversation
+/save                     Save session to HTML now
+/help                     Show all commands
+/exit                     Save session and quit</code></pre>
+    <div class="tip">
+      Every session is auto-saved as a styled HTML file in <code>kdp_agent/sessions/</code>
+      and automatically indexed into memory — so the agent remembers past conversations.
+    </div>
+  </div>
+
+  <div class="footer">
+    KDP Expert AI Agent &nbsp;|&nbsp; Built May 2026 &nbsp;|&nbsp;
+    Backend: Groq llama-3.3-70b-versatile (primary) · Ollama llama3.2:3b (offline fallback)
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+Best strategy for the next 15-30 days is this:
+
+1. Keep Book Bounty in reader mode at $5.
+2. Run very small Amazon ads only for keyword discovery and ranking signals, not profit.
+3. Keep hard stop rules so losses stay controlled.
+4. After day 15, decide whether to keep 0.99 or move to 1.99.
+
+I reviewed both listings:
+- B0DVWMFGJT: strong social proof (about 25 reviews, 4.7), topic = digital assets/passive income/startups.
+- B0H6VNH9P2: newer but promising (about 6 reviews, 4.8), topic = toxic boss/office politics/career survival.
+
+Important truth before spending:
+- At 0.99, royalty is usually about $0.35.
+- Break-even ads are extremely hard at this price unless conversion is unusually high.
+- So your first 15 days should be a data phase, not a profit phase.
+
+You asked for Publisher Rocket/Book Blaze level precision:
+- No public Amazon API gives exact organic keyword demand and competition like those tools display.
+- Those platforms use modeled estimates from autocomplete, rank signals, and marketplace scraping.
+- So the only precise validation is your own ad data: impressions, clicks, CPC, orders.
+
+15-day setup (Days 1-15)
+
+Campaign structure:
+- 1 manual keyword campaign per book
+- Match type: Exact only
+- Dynamic bids: Down only
+- Daily budget: $1 per book
+- Starting bid range: $0.12 to $0.20
+- No placement multipliers initially
+
+Optimization rhythm:
+- Check every 4 days, not daily.
+- If keyword has 0 impressions after 4 days: increase bid by $0.03.
+- If keyword has 8+ clicks and 0 orders: pause.
+- If keyword gets order(s): keep and protect budget.
+- Keep max 8 keywords active per book at a time.
+
+Keyword set for Book 1 (B0DVWMFGJT)
+Start with these 8 exact keywords:
+
+1. passive income ideas for beginners
+2. digital assets passive income
+3. make money online while working full time
+4. side hustle ideas while working full time
+5. how to create digital products
+6. build multiple income streams
+7. affiliate marketing for beginners
+8. financial freedom for salaried employees
+
+Reserve keywords to test in round 2 (swap in weak performers):
+1. online business ideas for beginners
+2. sell digital products online
+3. low content books kdp
+4. ebook publishing for beginners
+5. online course creation for beginners
+6. digital products to sell online
+7. niche blog passive income
+8. passive income with ai tools
+
+Negative keywords for Book 1:
+1. free
+2. pdf
+3. audiobook
+4. summary
+5. fiction
+6. novel
+7. crypto
+8. stocks
+
+Keyword set for Book 2 (B0H6VNH9P2)
+Start with these 8 exact keywords:
+
+1. toxic boss survival guide
+2. how to deal with toxic boss
+3. office politics survival guide
+4. difficult coworkers at work
+5. workplace gaslighting
+6. workplace bullying survival
+7. set boundaries at work
+8. career guide toxic workplace
+
+Reserve keywords to test in round 2:
+1. manipulative coworkers
+2. hostile work environment help
+3. toxic workplace coping strategies
+4. how to protect yourself at work
+5. dealing with favoritism at work
+6. hr complaints retaliation
+7. workplace conflict resolution for employees
+8. surviving corporate politics
+
+Negative keywords for Book 2:
+1. free
+2. pdf
+3. audiobook
+4. joke book
+5. murder
+6. thriller
+7. fiction
+8. novel
+
+Days 16-30 decision logic
+
+At day 15, evaluate each book:
+- Keep only top 3-5 keywords by click quality and orders.
+- Pause everything else.
+- If total clicks are happening but orders are poor, your issue is likely listing conversion or price-value mismatch, not keyword targeting.
+
+Price decision:
+- If ads spend keeps accumulating with weak conversions at 0.99, test 1.99 for 14 days.
+- Reason: 0.99 ad economics are too tight for sustained growth.
+- Keep the same keywords during the 1.99 test so results are comparable.
+
+Simple target metrics for this tiny-budget phase:
+- CTR: aim above 0.30%
+- CPC: keep near $0.12-$0.22
+- Conversion (orders/clicks): aim for 8%+ eventually
+- ACoS: likely high at first; acceptable short-term if you are buying data intentionally
+
+Best practical expectation with $1/day per book:
+- You are buying market intelligence and early relevance signals.
+- You are not buying guaranteed profitable sales yet.
+- Win condition in 30 days is finding 3-6 dependable keywords total across both books.
+
+If you want, I can give you the exact campaign names, ad group names, and a copy-paste keyword import sheet format so setup takes 10 minutes inside Amazon Ads.
